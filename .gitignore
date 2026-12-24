@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and generated artifacts
+dataset/raw/*
+dataset/processed/*
+dataset/train/*
+dataset/validation/*
+dataset/test/*
+dataset/real-receipt/
+dataset/edited-receipt/
+!dataset/raw/.gitkeep
+!dataset/processed/.gitkeep
+!dataset/train/.gitkeep
+!dataset/validation/.gitkeep
+!dataset/test/.gitkeep
+models/checkpoints/*
+models/final/*
+results/confusion_matrix/*
+results/plots/*
+results/metrics/*
+!models/checkpoints/.gitkeep
+!models/final/.gitkeep
+!results/confusion_matrix/.gitkeep
+!results/plots/.gitkeep
+!results/metrics/.gitkeep
+
+# Local environment and editor files
+.env
+.vscode/
