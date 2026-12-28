@@ -16,6 +16,10 @@ dataset/validation/*
 dataset/test/*
 dataset/real-receipt/
 dataset/edited-receipt/
+dataset/_quarantine/
+dataset/AC Transaction/
+dataset/Testing Transaction/
+dataset/boxes/
 !dataset/raw/.gitkeep
 !dataset/processed/.gitkeep
 !dataset/train/.gitkeep
